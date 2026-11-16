@@ -1,0 +1,6 @@
+# Descomentar si los datasets superan los 50 MB
+# raw_data/*.csv
+# arff_datasets/*.arff
+__pycache__/
+.ipynb_checkpoints/
+*.log
