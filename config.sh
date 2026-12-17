@@ -8,7 +8,7 @@ export SIZEOFAG_JAR="${MOA_DIR}/sizeofag-1.0.4.jar"
 export JVM_MEM="-Xmx4g"
 
 # --- RUTAS DE DATOS Y RESULTADOS ---
-export DATA_DIR="./data"
+export DATA_DIR="./arff_datasets"
 export RESULTS_DIR="./results"
 
 # Nodos: Isla Norte (WIL0331) e Isla Sur (ISL0661)
