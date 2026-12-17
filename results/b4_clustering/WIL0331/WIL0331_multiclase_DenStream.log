@@ -1,0 +1,56 @@
+
+{M}assive {O}nline {A}nalysis
+Version:  23.04 April 2023
+Copyright: (C) 2007-2023 University of Waikato, Hamilton, New Zealand
+Web: http://moa.cms.waikato.ac.nz/
+
+Reading arff file for normalization...- 0.00s [running] Preparing option stream...                                   ..done!
+Reading arff file for normalization.....done!
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+\ 0.94s [running] Doing task EvaluateClustering...                             microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+| 1.89s [running] Doing task EvaluateClustering...                             microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+/ 2.88s [running] Doing task EvaluateClustering...                             microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+microclusters which are not clustered:: 0
+                                                                               
+Task completed in 3.03s (CPU time)
+
+EvaluateClustering does not support custom output file (> [filename]).
+Check out the dump file to see the results (if you haven't specified, dumpClustering.csv by default).
