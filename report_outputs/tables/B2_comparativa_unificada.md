@@ -1,0 +1,32 @@
+| Isla    | Dataset    | Algoritmo             |   Instancias |   Accuracy (%) |   Accuracy Min (%) |   Kappa (%) |   Tiempo (s) |   RAM-Hours |
+|:--------|:-----------|:----------------------|-------------:|---------------:|-------------------:|------------:|-------------:|------------:|
+| ISL0661 | base       | NaiveBayes            |        26168 |        97.7453 |            75.5000 |     21.2241 |       0.2031 |      0.0000 |
+| ISL0661 | base       | LeveragingBagging     |        26168 |        99.1566 |            94.7000 |     17.8259 |       1.4062 |      0.0000 |
+| ISL0661 | base       | HoeffdingTree         |        26168 |        99.1377 |            94.4000 |     14.1378 |       0.3125 |      0.0000 |
+| ISL0661 | base       | HoeffdingAdaptiveTree |        26168 |        98.9302 |            94.0000 |     11.1466 |       0.4062 |      0.0000 |
+| ISL0661 | base       | OzaBagAdwin           |        26168 |        99.0811 |            94.4000 |      7.3717 |       1.1875 |      0.0000 |
+| ISL0661 | enriched   | LeveragingBagging     |        26120 |        99.1868 |            95.6000 |     17.4214 |       2.0469 |      0.0000 |
+| ISL0661 | enriched   | HoeffdingTree         |        26120 |        99.1358 |            94.6000 |     14.1011 |       0.4531 |      0.0000 |
+| ISL0661 | enriched   | NaiveBayes            |        26120 |        95.7509 |            67.5000 |     13.0262 |       0.2812 |      0.0000 |
+| ISL0661 | enriched   | HoeffdingAdaptiveTree |        26120 |        98.9377 |            94.0000 |      8.5949 |       0.6406 |      0.0000 |
+| ISL0661 | enriched   | OzaBagAdwin           |        26120 |        99.0717 |            95.0000 |      7.5607 |       1.4375 |      0.0000 |
+| ISL0661 | multiclase | LeveragingBagging     |        26119 |        92.5623 |            71.3000 |     22.6735 |       2.2656 |      0.0000 |
+| ISL0661 | multiclase | OzaBagAdwin           |        26119 |        91.5170 |            68.3000 |     17.2792 |       1.4688 |      0.0000 |
+| ISL0661 | multiclase | NaiveBayes            |        26119 |        84.7642 |            33.5000 |     16.0144 |       0.2812 |      0.0000 |
+| ISL0661 | multiclase | HoeffdingAdaptiveTree |        26119 |        90.0358 |            54.5000 |     15.1957 |       0.5312 |      0.0000 |
+| ISL0661 | multiclase | HoeffdingTree         |        26119 |        88.8264 |            52.6000 |     13.1779 |       0.4531 |      0.0000 |
+| WIL0331 | base       | NaiveBayes            |        26168 |        98.4774 |            90.0000 |     28.0588 |       0.1719 |      0.0000 |
+| WIL0331 | base       | HoeffdingAdaptiveTree |        26168 |        99.2472 |            96.9000 |     20.3205 |       0.4688 |      0.0000 |
+| WIL0331 | base       | LeveragingBagging     |        26168 |        99.2528 |            96.8000 |     18.7600 |       1.5469 |      0.0000 |
+| WIL0331 | base       | OzaBagAdwin           |        26168 |        99.1962 |            96.2000 |     13.1427 |       1.2031 |      0.0000 |
+| WIL0331 | base       | HoeffdingTree         |        26168 |        98.9774 |            93.8000 |      5.6192 |       0.3438 |      0.0000 |
+| WIL0331 | enriched   | LeveragingBagging     |        26120 |        99.2604 |            96.9000 |     19.7287 |       2.2031 |      0.0000 |
+| WIL0331 | enriched   | NaiveBayes            |        26120 |        96.6094 |            83.5000 |     17.7359 |       0.2812 |      0.0000 |
+| WIL0331 | enriched   | OzaBagAdwin           |        26120 |        99.1189 |            95.6000 |     11.9856 |       1.4688 |      0.0000 |
+| WIL0331 | enriched   | HoeffdingAdaptiveTree |        26120 |        98.9283 |            93.6000 |     10.0110 |       0.6406 |      0.0000 |
+| WIL0331 | enriched   | HoeffdingTree         |        26120 |        99.0415 |            93.8000 |      8.6903 |       0.4375 |      0.0000 |
+| WIL0331 | multiclase | LeveragingBagging     |        26119 |        92.0491 |            68.9000 |     21.0595 |       2.3125 |      0.0000 |
+| WIL0331 | multiclase | NaiveBayes            |        26119 |        82.9566 |            28.9000 |     16.5994 |       0.2969 |      0.0000 |
+| WIL0331 | multiclase | OzaBagAdwin           |        26119 |        91.2415 |            66.4000 |     16.4234 |       1.5000 |      0.0000 |
+| WIL0331 | multiclase | HoeffdingAdaptiveTree |        26119 |        90.5811 |            64.3000 |     13.9674 |       0.6094 |      0.0000 |
+| WIL0331 | multiclase | HoeffdingTree         |        26119 |        89.6415 |            46.8000 |      8.2313 |       0.4219 |      0.0000 |
