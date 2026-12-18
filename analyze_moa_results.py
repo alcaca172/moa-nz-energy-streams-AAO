@@ -24,8 +24,7 @@ ISLANDS = {
     "ISL0661": "Isla Sur (ISL0661)",
 }
 
-# (Opcional) Si la Persona A te pasa un CSV de fechas alineado con las filas del ARFF,
-# indica aquí las rutas para mostrar fechas reales en el eje X de la Tarea B3.
+
 # El CSV debe tener una columna llamada 'timestamp' o 'date' (o la primera columna).
 DATES_FILES = {
     "WIL0331": None,  # Ejemplo: Path("./data/WIL0331_dates.csv")
